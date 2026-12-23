@@ -29,3 +29,4 @@ functions/firestore-debug.log
 ui-debug.log
 firebase/functions/.secret.local
 firebase/functions/.runtimeconfig.json
+env.local
